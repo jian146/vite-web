@@ -3,6 +3,7 @@ import {Link, Outlet, useParams, useSearchParams} from "react-router-dom"
 import DouDiZhuPage from "./pages/DouDiZhu/douDiZhu"
 import RoomPage from "./pages/DouDiZhu"
 import Home from "./pages/home"
+import WordPage from "./pages/word"
 
 function About() {
   return (
@@ -100,5 +101,9 @@ export const routes: RouteObject[] = [
   {
     path: "/room",
     element: <RoomPage />,
+  },
+  {
+    path: "/word",
+    element: <WordPage />,
   },
 ]

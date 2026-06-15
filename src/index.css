@@ -55,8 +55,25 @@
  
 }
 
-body {
-  margin: 0;
+
+
+
+.break {
+  break-inside: avoid;
+}
+* {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
 }
 
+
+
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #f3f4f6;
+  width:100vw;
+  height:100vh;
+}
 

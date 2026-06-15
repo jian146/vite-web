@@ -1,6 +1,7 @@
 import newRequest from "@/utils/request"
 import {Button} from "antd"
 import {useEffect, useRef, useState} from "react"
+import KOKPage from "../KOK"
 
 export default function Home() {
   const [chatResult, setChatResult] = useState("")
@@ -8,7 +9,7 @@ export default function Home() {
 
   useEffect(() => {
     console.log("Home")
-    getUserInfo()
+    // getUserInfo()
   }, [])
 
   const chat = async () => {
@@ -83,27 +84,8 @@ export default function Home() {
   }
 
   return (
-    <div style={{padding: 24}}>
-      <div style={{marginBottom: 12, display: "flex", gap: 8}}>
-        <Button type="primary" onClick={chat}>
-          发送流式请求
-        </Button>
-        <Button onClick={getUserInfo}>获取用户信息</Button>
-      </div>
-      {chatResult && (
-        <div
-          style={{
-            padding: 12,
-            background: "#f5f5f5",
-            color: "black",
-            borderRadius: 6,
-            whiteSpace: "pre-wrap",
-            lineHeight: 1.7,
-          }}
-        >
-          {chatResult}
-        </div>
-      )}
+    <div>
+      <KOKPage></KOKPage>
     </div>
   )
 }

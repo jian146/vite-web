@@ -1,0 +1,52 @@
+/* A4 页面 */
+.resume {
+  width: 210mm;
+  min-height: 297mm;
+  padding: 10mm;
+  box-sizing: border-box;
+  border-top: 0.1px solid transparent;
+  overflow: hidden; /* ⭐关键 */
+
+}
+
+
+/* 标题 */
+.title {
+  font-weight: bold;
+  margin-bottom: 6px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #ddd;
+  font-size: 1.15rem;
+}
+
+/* 每个模块避免被分页切断 */
+.section {
+  margin-bottom: 10mm;
+//   break-inside: avoid;
+}
+
+
+
+@page {
+  size: A4;
+  margin: 0;
+}
+
+@media print {
+  body {
+    margin: 0;
+    background: white;
+  }
+
+  .page {
+    margin: 0; /* 去掉屏幕居中 */
+    box-shadow: none;
+  }
+    .no-print {
+    display: none;
+  }
+   .page-break {
+    page-break-before: always;
+    padding-top:10mm;
+  }
+}

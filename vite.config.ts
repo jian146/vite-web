@@ -10,6 +10,11 @@ export default defineConfig(({ mode }) => {
 
   return {
     plugins: [react()],
+    css: {
+      modules: {
+        localsConvention: 'camelCase',
+      },
+    },
     resolve: {
       alias: {
         '@': path.resolve(__dirname, 'src'),
