@@ -15,7 +15,7 @@ interface I_Skill{
      description:string //技能描述
 
 }
- const baseHero:I_Hero[]=[
+ export const baseHero:I_Hero[]=[
     {
         name: "民兵队长",
         skill: [
